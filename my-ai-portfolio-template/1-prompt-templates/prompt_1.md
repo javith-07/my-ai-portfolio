@@ -35,4 +35,16 @@ before prompt engineering model dumped huge response
 ## Result after change
 Improved
 ## Honest conclusion
-good
+Your first prompt asked for a general explanation. The response was detailed and included diagrams, an equation and additional information.
+
+Your second prompt was much more specific. It clearly defined:
+
+Role
+
+Task
+
+Context
+
+Instructions and constraints
+
+The second response followed those instructions much more closely.
