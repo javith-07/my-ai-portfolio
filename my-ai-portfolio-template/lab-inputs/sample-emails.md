@@ -12,7 +12,8 @@ Use with: classify each as complaint, query or feedback. Reply with ONE word.
 8. "Great, another late delivery. Really impressive."
 9. "Love the product, but how do I return the extra charger?"
 10. "Please send me the invoice for last month's order."
-answer:
+    
+Answer:
 1. Complaint
 2. Query
 3. Feedback
