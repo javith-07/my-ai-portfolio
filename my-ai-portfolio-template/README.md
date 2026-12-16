@@ -5,11 +5,12 @@
 **Batch / Year:** 2024-2028
 
 ## About me
-
+Biotechnology student passionate about AI, machine learning, and drug discovery. Interested in exploring innovative technologies and applying computational approaches to solve real-world biological problems.
 
 ## Skills I learned
-- 
-- 
+1. Prompt Engineering
+2. AI Content Generation
+
 
 ## My work
 | Day | Folder | What is inside |
