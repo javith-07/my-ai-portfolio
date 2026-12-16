@@ -24,4 +24,4 @@ Biotechnology student passionate about AI, machine learning, and drug discovery.
 | 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
 | 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
 | 5 | [4-mini-project](4-mini-project/) | Team project and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+| 5 | my-ai-portfolio-template/5-reflection | What AI did well, where it failed |
