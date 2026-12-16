@@ -13,13 +13,9 @@ If an opportunity is available, kindly let me know the application process, elig
 Thank you for your time and consideration. I look forward to hearing from you.
 
 Best regards,  
-[Your Name]  
+Javith Ahmed  
 B.Tech Biotechnology  
 Sathyabama Institute of Science and Technology  
-[Email Address]  
-[Phone Number]
-
----
 
 ## Generative AI usage note
 Generative AI was used to organise the information, improve clarity, and maintain a professional tone. Before sending, replace the placeholders and verify that the recipient, organisation, dates, and claims are accurate.
