@@ -4,7 +4,7 @@ Name: H N JAVITH AHMED
 
 Programme: B.Tech Biotech
 
-Course:** Generative AI 
+Course: Generative AI 
 
 Batch / Year:** 2024-2028
 
