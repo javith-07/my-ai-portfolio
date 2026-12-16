@@ -1,9 +1,12 @@
 # My AI Portfolio
 
-**Name: H N JAVITH AHMED
+Name: H N JAVITH AHMED
+
 Programme: B.Tech Biotech
-**Course:** Generative AI 
-**Batch / Year:** 2024-2028
+
+Course:** Generative AI 
+
+Batch / Year:** 2024-2028
 
 ## About me
 Biotechnology student passionate about AI, machine learning, and drug discovery. Interested in exploring innovative technologies and applying computational approaches to solve real-world biological problems.
