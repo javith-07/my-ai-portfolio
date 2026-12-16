@@ -1,11 +1,11 @@
 # My AI Portfolio
 
-**Name:** 
+**Name: H N JAVITH AHMED
 **Course:** Generative AI 
-**Batch / Year:** 
+**Batch / Year:** 2024-2028
 
 ## About me
-Write 2 to 3 lines about yourself.
+
 
 ## Skills I learned
 - 
