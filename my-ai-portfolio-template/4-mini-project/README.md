@@ -27,5 +27,4 @@ Uses a CSV dataset containing job ID, company, role, location, experience, and j
 ### Learning Outcomes
 Gained practical experience in Generative AI integration, prompt engineering, API handling, data processing, skill extraction, and interactive dashboard development.
 
-### Application
-[Live Demo – AI Job Posting Skill Extractor](https://my-ai-portfolio-zyuz2ztmmxigiqtxp5gglu.streamlit.app/)
+
